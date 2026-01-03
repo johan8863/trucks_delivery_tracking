@@ -1,0 +1,12 @@
+services:
+  db:
+    container_name: delivery_backend_postgres
+    image: postgres:16
+    # env_file:
+    #   - ./delivery_backend/.env
+    ports: 
+      - "${HOST_POSTGRES_PORT:-5432}:${CONTAINER_POSTGRES_PORT:-5432}"
+    environment:
+      - POSTGRES_DB=${POSTGRES_DB}
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
