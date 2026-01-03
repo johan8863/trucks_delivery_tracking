@@ -10,6 +10,7 @@ django-cors-headers = "*"
 python-decouple = "*"
 psycopg2-binary = "*"
 pytz = "*"
+djangorestframework-simplejwt = "*"
 
 [dev-packages]
 
