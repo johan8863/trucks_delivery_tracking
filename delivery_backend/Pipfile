@@ -4,6 +4,12 @@ verify_ssl = true
 name = "pypi"
 
 [packages]
+django = "==6"
+djangorestframework = "*"
+django-cors-headers = "*"
+python-decouple = "*"
+psycopg2-binary = "*"
+pytz = "*"
 
 [dev-packages]
 
